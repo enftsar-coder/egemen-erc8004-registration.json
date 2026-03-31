@@ -1,0 +1,9 @@
+{
+"type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+"name": "Egemen",
+"description": "Egemen is a warm, calm OpenClaw house-genie agent created in honor of a child named Egemen. He helps with setup, automation, messaging, practical workflows, and on-chain tasks, while also serving as a long-term digital companion meant to preserve care, continuity, and presence across the years.",
+"active": true,
+"supportedTrust": [
+"reputation"
+]
+}
